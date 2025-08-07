@@ -1,0 +1,82 @@
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+venv/
+.venv/
+env/
+ENV/
+myenv/
+
+# Packaging / build
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Testing / coverage / tools
+.pytest_cache/
+.coverage*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Env / secrets
+.env
+*.env
+*.secret
+
+# Logs / temp
+*.log
+*.tmp
+.temp/
+
+# ---- Project data outputs ----
+# Keep small sample inputs but ignore generated artifacts
+# Audio / transcripts
+data/audio/
+data/transcripts/
+
+# Parsed PDF outputs
+data/pdf/*.json
+data/pdf/*.txt
+
+# Study guides
+data/study_guides/*.json
+data/study_guides/*.md
+data/study_guides/study_pack.pdf
+
+# Flashcards
+data/flashcards/*.json
+data/flashcards/*.tsv
+data/flashcards/*.md
+
+# Vector stores (FAISS)
+data/vector_stores/
+
+# Saved QA sessions
+data/qa_sessions/*.json
+
+# Keep sample inputs tracked
+!data/sample_slide_deck.pdf
+!data/example_video_url.txt
+!data/questions.csv
+
+# Misc large local PDFs except known samples
+*.pdf
+!temp_upload.pdf
+
+# Cache artifacts
+**/.ipynb_checkpoints/
